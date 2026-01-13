@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: vhd
+  mongodb:
+    uri: mongodb://localhost/vehicles
+
+server:
+  port: 8082
+
+app:
+  name: Vehicle Management Service API
+  version: 1.0.0
+  description: API for managing vehicles
+  maintainer:
+    email: ashu@gmail.com
+    name: Ashu Kumar
