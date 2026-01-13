@@ -1,8 +1,34 @@
+#spring:
+#  application:
+#    name: vhd
+#  mongodb:
+#    uri: mongodb://localhost/vehicles
+
 spring:
-  application:
-    name: vhd
-  mongodb:
-    uri: mongodb://localhost/vehicles
+  datasource:
+    url: jdbc:h2:mem:vehicledb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+    data:
+      mongodb:
+        uri: mongodb://localhost/vehicles
+      application:
+        name: vh
+
+    jpa:
+      hibernate:
+        ddl-auto: update # creates schema automatically
+      show-sql: true
+      properties:
+        hibernate:
+          format_sql: true
+
+    h2:
+      console:
+        enabled: true
+        path: /h2-console
+
 
 server:
   port: 8082
